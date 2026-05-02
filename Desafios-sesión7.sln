@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Desafio1-Calculadora", "Desafios-sesión7\Desafio1-Calculadora.csproj", "{045C9470-B1C4-4E28-B390-88735E5F8C8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Desafio2", "Desafio2\Desafio2.csproj", "{521BFCE2-78BA-48FC-96C7-0175C2CC26BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Desafio3-Auto", "Desafio3-Auto\Desafio3-Auto.csproj", "{E3055F1F-CFBA-4918-B1EF-D00937E8BFEA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{045C9470-B1C4-4E28-B390-88735E5F8C8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{045C9470-B1C4-4E28-B390-88735E5F8C8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{045C9470-B1C4-4E28-B390-88735E5F8C8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{045C9470-B1C4-4E28-B390-88735E5F8C8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{521BFCE2-78BA-48FC-96C7-0175C2CC26BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{521BFCE2-78BA-48FC-96C7-0175C2CC26BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{521BFCE2-78BA-48FC-96C7-0175C2CC26BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{521BFCE2-78BA-48FC-96C7-0175C2CC26BE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E3055F1F-CFBA-4918-B1EF-D00937E8BFEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3055F1F-CFBA-4918-B1EF-D00937E8BFEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3055F1F-CFBA-4918-B1EF-D00937E8BFEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3055F1F-CFBA-4918-B1EF-D00937E8BFEA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
